@@ -1,0 +1,19 @@
+CourseID,CourseName,SubjectID,Level
+1,Algebra 1,1,Middle
+2,Algebra 2,1,High
+3,Geometry,1,High
+4,Calculus,1,College
+5,Early Math,1,Elementary
+6,Biology,2,High
+7,Chemistry,2,High
+8,Physics,2,High
+9,Intro to Computer Science,3,Middle
+10,AP Computer Science,3,High
+11,Grammar,4,Elementary
+12,Reading Comprehension,4,Elementary
+13,US History,5,High
+14,World History,5,Middle
+15,SAT Prep,6,High
+16,AP Exam Prep,6,High
+17,Microeconomics,7,College
+18,Personal Finance,8,High

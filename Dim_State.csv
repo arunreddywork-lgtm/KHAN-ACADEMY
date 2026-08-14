@@ -1,0 +1,21 @@
+StateID,StateName,Region
+1,California,West
+2,Texas,South
+3,New York,Northeast
+4,Florida,South
+5,Illinois,Midwest
+6,Pennsylvania,Northeast
+7,Ohio,Midwest
+8,Georgia,South
+9,North Carolina,South
+10,Michigan,Midwest
+11,New Jersey,Northeast
+12,Virginia,South
+13,Washington,West
+14,Arizona,West
+15,Massachusetts,Northeast
+16,Colorado,West
+17,Oregon,West
+18,Minnesota,Midwest
+19,Wisconsin,Midwest
+20,Tennessee,South
